@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Basics Exercise 1</title>
+</head>
+<body>
+  <header id="site-header" class="header">
+    <h1>HTML Basics Exercise 1</h1>
+    <p class="subtitle">Foundational HTML5 structure, semantic tags, and attributes.</p>
+    <nav aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#topics">Key Topics</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="about" class="card">
+      <h2>About This Page</h2>
+      <p>
+        This page demonstrates core HTML elements including headings, paragraphs,
+        lists, links, and images inside a clean semantic layout.
+      </p>
+    </section>
+
+    <section id="topics" class="card">
+      <h2>Core HTML Elements</h2>
+      <ul class="topic-list">
+        <li>Headings (<code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>) and paragraphs (<code>&lt;p&gt;</code>)</li>
+        <li>Ordered and unordered lists (<code>&lt;ol&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;li&gt;</code>)</li>
+        <li>Links with <code>href</code> and images with <code>src</code> and <code>alt</code></li>
+      </ul>
+    </section>
+
+    <section id="resources" class="card">
+      <h2>Sample Image &amp; External Link</h2>
+      <img
+        src="https://via.placeholder.com/600x250"
+        alt="Placeholder banner representing HTML web content"
+        class="banner-img"
+      />
+      <p>
+        Learn more on the
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+          MDN HTML Documentation
+        </a>.
+      </p>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="footer">
+    <p>&copy; 2026 Frontend Web Development Exercise</p>
+  </footer>
+</body>
+</html>
